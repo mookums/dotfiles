@@ -105,14 +105,6 @@ in
   security.pam.services.login.enableGnomeKeyring = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
 
-  services.ollama = {
-    enable = true;
-    package = pkgs.ollama-cuda;
-    host = "0.0.0.0";
-    port = 11434;
-    loadModels = [ "qwen2.5-coder:7b" ];
-  };
-
   hardware.nvidia = {
     modesetting.enable = true;
     powerManagement.enable = false;

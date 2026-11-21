@@ -33,6 +33,7 @@
         inherit system;
         config = {
           allowUnfree = true;
+          chromium.enableWideVine = true;
         };
       };
     in

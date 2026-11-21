@@ -110,8 +110,8 @@ let
 
   sharedSessionVariables = {
     SHELL = "${pkgs.bash}/bin/bash";
-    EDITOR = "nvim";
-    GIT_EDITOR = "nvim";
+    EDITOR = "hx";
+    GIT_EDITOR = "hx";
     DOTFILES = dotfilesPath;
     BROWSER = "chromium";
     ELECTRON_OZONE_PLATFORM_HINT = "auto";
