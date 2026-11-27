@@ -2,9 +2,6 @@
 {
   # Enable the X11 windowing system.
   services.xserver.enable = true;
-  services.displayManager.ly = {
-    enable = true;
-  };
 
   services.xserver.windowManager.i3 = {
     enable = true;
@@ -14,6 +11,10 @@
       i3status
       i3lock
     ];
+  };
+
+  services.displayManager.ly = {
+    enable = true;
   };
 
   services.pipewire = {
@@ -26,6 +27,12 @@
   services.devmon.enable = true;
   services.gvfs.enable = true;
   services.udisks2.enable = true;
+
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+    config.common.default = [ "gtk" ];
+  };
 
   environment.systemPackages = with pkgs; [
     rofi

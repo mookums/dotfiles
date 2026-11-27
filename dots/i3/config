@@ -15,6 +15,7 @@ exec --no-startup-id dex --autostart --environment i3
 
 # Set Wallpaper
 exec --no-startup-id sh $HOME/.fehbg
+exec --no-startup-id dunst &
 
 # Environment Variables
 exec systemctl --user import-environment
