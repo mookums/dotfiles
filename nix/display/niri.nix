@@ -4,8 +4,17 @@
     enable = true;
   };
 
-  services.displayManager.ly = {
+  services.greetd = {
     enable = true;
+    settings = {
+      default_session = {
+        command = "${pkgs.tuigreet}/bin/tuigreet --time --remember --remember-user-session --cmd niri-session";
+      };
+    };
+  };
+
+  environment.sessionVariables = {
+    NIXOS_OZONE_WL = "1";
   };
 
   services.pipewire = {
@@ -14,7 +23,6 @@
   };
 
   services.libinput.enable = true;
-  programs.light.enable = true;
   services.devmon.enable = true;
   services.gvfs.enable = true;
   services.udisks2.enable = true;
@@ -30,5 +38,6 @@
     mako
     wl-clipboard
     wdisplays
+    brightnessctl
   ];
 }

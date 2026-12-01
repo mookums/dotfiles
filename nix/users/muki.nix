@@ -217,9 +217,11 @@ in
       "ghostty".source = ./../../dots/ghostty;
       "sway".source = ./../../dots/sway;
       "i3".source = ./../../dots/i3;
+      "niri".source = ./../../dots/niri;
       "helix".source = ./../../dots/helix;
       "rofi".source = ./../../dots/rofi/config;
       "tmux".source = ./../../dots/tmux;
+      "waybar".source = ./../../dots/waybar;
     };
 
     dataFile = {

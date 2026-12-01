@@ -9,6 +9,8 @@ auto-format = true
 
 [language-server.rust-analyzer.config]
 check = { command = "clippy" }
+cargo = { buildScripts = { enable = true }}
+procMacro = { enable = true }
 
 [[language]]
 name = "svelte"

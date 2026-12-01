@@ -15,9 +15,9 @@ in
 {
   imports = [
     ./hardware/albatross.nix
-    ../display/i3.nix
+    # ../display/i3.nix
     # ../display/sway.nix
-    # ../display/niri.nix
+    ../display/niri.nix
     agenix.nixosModules.default
     ../module/chromium.nix
     home-manager.nixosModules.home-manager

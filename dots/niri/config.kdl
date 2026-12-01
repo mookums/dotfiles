@@ -1,0 +1,117 @@
+input {
+    keyboard {
+        xkb {}
+    }
+
+    touchpad {
+        tap
+    }
+}
+
+output "*" {
+    background-color "#000000"
+}
+
+layout {
+    gaps 10
+
+    focus-ring {
+        off
+    }
+
+    border {
+        width 2
+    }
+}
+
+spawn-at-startup "swaybg" "-o" "*" "-i" "/home/muki/.wallpaper/thegulfstream.jpg" "-m" "fill"
+spawn-at-startup "mako"
+spawn-at-startup "waybar"
+
+binds {
+    Mod+Shift+Slash { show-hotkey-overlay; }
+
+    XF86AudioPlay { spawn "playerctl" "play-pause"; }
+    XF86AudioPrev { spawn "playerctl" "prev"; }
+    XF86AudioNext { spawn "playerctl" "next"; }
+    XF86AudioRaiseVolume { spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "+5%"; }
+    XF86AudioLowerVolume { spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "-5%"; }
+    XF86AudioMute { spawn "pactl" "set-sink-mute" "@DEFAULT_SINK@" "toggle"; }
+    XF86AudioMicMute { spawn "pactl" "set-source-mute" "@DEFAULT_SOURCE@" "toggle"; }
+
+    XF86MonBrightnessUp { spawn "brightnessctl" "set" "5%+"; }
+    XF86MonBrightnessDown { spawn "brightnessctl" "set" "5%-"; }
+
+    Print { spawn "flameshot" "gui"; }
+
+    Mod+Shift+Q { close-window; }
+    Mod+Return { spawn "ghostty" "-e" "/run/current-system/sw/bin/bash" "-c" "~/.dotfiles/helpers/term-start.sh"; }
+    Mod+B { spawn "chromium"; }
+    Mod+D { spawn "rofi" "-show" "drun" "-show-icons" "-columns" "3" "-lines" "9"; }
+
+    Mod+J { focus-column-left; }
+    Mod+K { focus-window-down; }
+    Mod+L { focus-window-up; }
+    Mod+Semicolon { focus-column-right; }
+
+    Mod+Left { focus-column-left; }
+    Mod+Down { focus-window-down; }
+    Mod+Up { focus-window-up; }
+    Mod+Right { focus-column-right; }
+
+    Mod+Shift+J { move-column-left; }
+    Mod+Shift+K { move-window-down; }
+    Mod+Shift+L { move-window-up; }
+    Mod+Shift+Semicolon { move-column-right; }
+
+    Mod+Shift+Left { move-column-left; }
+    Mod+Shift+Down { move-window-down; }
+    Mod+Shift+Up { move-window-up; }
+    Mod+Shift+Right { move-column-right; }
+
+    Mod+V { switch-preset-column-width; }
+
+    Mod+F { fullscreen-window; }
+
+    Mod+W { toggle-column-tabbed-display; }
+
+    Mod+Shift+Space { toggle-window-floating; }
+
+    Mod+Space { switch-focus-between-floating-and-tiling; }
+
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+    Mod+6 { focus-workspace 6; }
+    Mod+7 { focus-workspace 7; }
+    Mod+8 { focus-workspace 8; }
+    Mod+9 { focus-workspace 9; }
+    Mod+0 { focus-workspace 10; }
+
+    Mod+Shift+1 { move-window-to-workspace 1; }
+    Mod+Shift+2 { move-window-to-workspace 2; }
+    Mod+Shift+3 { move-window-to-workspace 3; }
+    Mod+Shift+4 { move-window-to-workspace 4; }
+    Mod+Shift+5 { move-window-to-workspace 5; }
+    Mod+Shift+6 { move-window-to-workspace 6; }
+    Mod+Shift+7 { move-window-to-workspace 7; }
+    Mod+Shift+8 { move-window-to-workspace 8; }
+    Mod+Shift+9 { move-window-to-workspace 9; }
+    Mod+Shift+0 { move-window-to-workspace 10; }
+
+    Mod+Shift+E { quit; }
+
+    Mod+R { switch-preset-column-width; }
+
+    Mod+Minus { set-column-width "-10%"; }
+    Mod+Equal { set-column-width "+10%"; }
+    Mod+Shift+Minus { set-window-height "-10%"; }
+    Mod+Shift+Equal { set-window-height "+10%"; }
+}
+
+window-rule {
+    match app-id="org.pulseaudio.pavucontrol"
+    open-floating true
+}
