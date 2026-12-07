@@ -40,13 +40,6 @@ in
   boot.loader.systemd-boot.enable = true;
   networking.hostName = hostName;
 
-  deployment = {
-    targetUser = "root";
-    targetHost = hostName;
-    tags = [ "laptop" ];
-    allowLocalDeployment = true;
-  };
-
   services.printing.enable = true;
   services.fprintd.enable = true;
   security.pam.services.login.fprintAuth = true;

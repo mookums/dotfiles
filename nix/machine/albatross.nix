@@ -45,13 +45,6 @@ in
 
   networking.hostName = hostName;
 
-  deployment = {
-    targetUser = "root";
-    targetHost = hostName;
-    tags = [ "desktop" ];
-    allowLocalDeployment = true;
-  };
-
   services.printing.enable = true;
 
   services.avahi = {

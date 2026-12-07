@@ -6,7 +6,6 @@
 }:
 let
   hostName = "fog";
-  hostStaticIp = "5.78.88.217";
   stateVersion = "25.05";
   headscalePort = 9892;
   goatcounterPort = 9893;
@@ -16,12 +15,6 @@ in
     ./hardware/fog.nix
     agenix.nixosModules.default
   ];
-
-  deployment = {
-    targetUser = "root";
-    targetHost = hostStaticIp;
-    tags = [ "server" ];
-  };
 
   age.secrets = { };
 
