@@ -40,6 +40,7 @@ let
     feh
     zathura
     sqlitebrowser
+    tracy
   ];
 
   themePackages = with pkgs; [
