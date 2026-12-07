@@ -83,7 +83,6 @@ let
       withOpenASAR = true;
       withVencord = true;
     })
-    spotify
     vlc
     prismlauncher
     slack
