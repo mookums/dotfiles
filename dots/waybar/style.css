@@ -72,12 +72,15 @@ button:hover {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
   border-radius: 2px;
   padding: 0px;
-  min-width: 32px;
   margin: 0 1px;
   opacity: 0.55;
   color: @fg;
   font-size: 15px;
   font-weight: bold;
+}
+
+#workspaces button label {
+  min-width: 32px;
 }
 
 #workspaces button.active {
