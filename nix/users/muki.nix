@@ -90,7 +90,7 @@ let
     obs-studio
     kdePackages.kdenlive
     tenacity
-
+    inkscape
   ];
 
   selectedPackages =
