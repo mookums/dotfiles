@@ -44,7 +44,9 @@ binds {
     XF86MonBrightnessUp { spawn "brightnessctl" "set" "5%+"; }
     XF86MonBrightnessDown { spawn "brightnessctl" "set" "5%-"; }
 
-    Print { spawn "flameshot" "gui"; }
+    Print { screenshot; }
+    Ctrl+Print { screenshot-screen; }
+    Alt+Print { screenshot-window; }
 
     Mod+Shift+Q { close-window; }
     Mod+Return { spawn "ghostty" "-e" "/run/current-system/sw/bin/bash" "-c" "~/.dotfiles/helpers/term-start.sh"; }
