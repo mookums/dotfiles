@@ -47,6 +47,7 @@ let
     dconf
     papirus-icon-theme
     nerd-fonts.jetbrains-mono
+    nerd-fonts.space-mono
   ];
 
   profilingPackages = with pkgs; [
