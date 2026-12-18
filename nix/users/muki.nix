@@ -91,6 +91,7 @@ let
     kdePackages.kdenlive
     tenacity
     inkscape
+    thunderbird
   ];
 
   selectedPackages =
